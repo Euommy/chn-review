@@ -23,6 +23,8 @@ Add a line to the list in `questions.js`:
 - `w` is the week: 1, 2, 3, 4, 6, 7, 8, 10, 11, 12 or 13.
 - `a` lists the correct options, counted from 0. Two or more make it select-all.
 - `id` must be unique.
+- For a multiple-multiple question, add `"l":["Statement one","Statement two"]` and write options such as `"i and ii"`.
+- For a matching question, add `"m":["Item one","Item two"]`. `o` holds the choices and `a` gives the correct choice for each item, in order.
 
 - `t` (optional) is the topic number used by My mistakes. It is the position in the `"k":"t"` list, counted from 0. Copy it from a similar question.
 
